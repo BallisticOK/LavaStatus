@@ -1,7 +1,7 @@
 [
   {
-    "identifier": "NekoLavaV4",
-    "host": "lavalinkv4.nekosunevr.co.uk",
+    "identifier": "NekoLavaV4UK",
+    "host": "lavav4uk.nekosunevr.co.uk",
     "port": 443,
     "password": "nekonekoniii",
     "secure": true,
