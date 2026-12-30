@@ -1,9 +1,9 @@
 [
     {
         "identifier": "nazha-main",
-        "host": "lavalink.nazha.online",
+        "host": "lavalink.nazha.bond",
         "port": 443,
-        "password": "nazhafreelava",
+        "password": "nazhamusic-freelava",
         "secure": true,
         "restVersion": "v4"
     }
